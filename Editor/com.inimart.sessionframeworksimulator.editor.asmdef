@@ -1,0 +1,18 @@
+{
+    "name": "com.inimart.sessionframeworksimulator.editor",
+    "references": [
+        "com.inimart.sessionframework",
+        "com.inimart.sessionframework.editor",
+        "com.inimart.sessionframeworksimulator"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": []
+}

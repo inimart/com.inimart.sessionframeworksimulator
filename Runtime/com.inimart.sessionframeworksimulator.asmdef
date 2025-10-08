@@ -1,0 +1,14 @@
+{
+    "name": "com.inimart.sessionframeworksimulator",
+    "references": [
+        "com.inimart.sessionframework"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": []
+}

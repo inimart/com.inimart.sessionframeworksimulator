@@ -1,0 +1,22 @@
+{
+  "name": "com.inimart.sessionframeworksimulator",
+  "version": "1.0.0",
+  "displayName": "Session Framework Simulator",
+  "description": "Simulator and editor tools for Session Framework",
+  "unity": "2019.4",
+  "keywords": [
+    "session",
+    "framework",
+    "simulator",
+    "editor",
+    "tools"
+  ],
+  "author": {
+    "name": "Inimart",
+    "email": ""
+  },
+  "dependencies": {
+    "com.inimart.sessionframework": "1.0.6",
+    "com.unity.nuget.newtonsoft-json": "3.0.1"
+  }
+}
